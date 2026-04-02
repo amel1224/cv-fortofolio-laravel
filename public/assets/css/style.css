@@ -1,0 +1,488 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  background: #fff;
+  color: #444;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #ffcce0;
+  padding: 30px 20px;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.sidebar h2 {
+  margin-bottom: 40px;
+  font-size: 22px;
+  text-align: center;
+  color: #444;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 20px 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  color: #ff4da6;
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 220px;
+  width: calc(100% - 220px);
+}
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  background: url("../img/delow.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: #fff;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 192, 203, 0.4); /* overlay pink soft */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.hero-text h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 28px;
+}
+
+/* Foto bulat di samping */
+.hero-photo img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  object-fit: cover;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Section */
+section {
+  padding: 80px 60px;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #ff4da6;
+}
+
+/* Typing effect */
+.typing {
+  border-right: 3px solid #fff;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 4s steps(30, end) infinite alternate;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+.sidebar-social {
+  display: flex;
+  justify-content: center; /* tengah */
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.sidebar-social a {
+  font-size: 20px;
+  color: #444;
+  transition: 0.3s;
+}
+
+.sidebar-social a:hover {
+  color: #ff4da6; /* warna pink saat hover */
+}
+.resume-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 30px;
+}
+
+.resume-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #ccc; /* garis tengah */
+  transform: translateX(-50%);
+}
+
+.resume-column {
+  width: 45%;
+}
+
+.resume-column h3 {
+  margin-bottom: 20px;
+  color: #ff4d88; /* warna judul Education/Experience */
+}
+
+.resume-item {
+  margin-bottom: 25px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.resume-item::before {
+  content: "";
+  position: absolute;
+  left: -13px; /* bulatan tepat di garis */
+  top: 5px;
+  width: 15px;
+  height: 15px;
+  background: #ff4d88;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.year {
+  font-weight: bold;
+  color: #666;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.resume-item h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+.about-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.about-img img {
+  width: 220px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h3 {
+  margin-bottom: 10px;
+  color: #ff4d88;
+}
+
+.about-info {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.about-info li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.about-info strong {
+  display: inline-block;
+  width: 160px; /* biar rata kiri */
+  color: #333;
+}
+.about-img img {
+  width: 160px;   /* lebih kecil dari sebelumnya 220px */
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.about-footer {
+  margin-top: 20px;
+  font-style: italic;
+  color: #666;
+}
+/* Summary */
+.summary-box {
+  background: #f9f9f9;
+  border-left: 4px solid #ff4d88;
+  padding: 15px 20px;
+  margin: 20px 0 40px;
+  border-radius: 6px;
+}
+
+.summary-box h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #333;
+}
+
+.summary-box p {
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Resume Container */
+.resume-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 30px;
+}
+
+.resume-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #ccc; /* garis tengah */
+  transform: translateX(-50%);
+}
+
+.resume-column {
+  width: 45%;
+}
+
+.resume-column h3 {
+  margin-bottom: 20px;
+  color: #ff4d88;
+}
+
+.resume-item {
+  margin-bottom: 25px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.resume-item::before {
+  content: "";
+  position: absolute;
+  left: -13px; /* bulatan pas di garis */
+  top: 5px;
+  width: 15px;
+  height: 15px;
+  background: #ff4d88;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.year {
+  font-weight: bold;
+  color: #666;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.resume-item h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+/* Resume Container */
+.resume-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-top: 30px;
+}
+
+.resume-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  background: #ccc;
+  transform: translateX(-50%);
+}
+
+.resume-column {
+  width: 45%;
+}
+
+.resume-column h3 {
+  margin: 25px 0 20px;
+  color: #ff4d88;
+}
+
+/* Resume Item */
+.resume-item,
+.skill {
+  margin-bottom: 25px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.resume-item::before,
+.skill::before {
+  content: "";
+  position: absolute;
+  left: -13px;
+  top: 5px;
+  width: 15px;
+  height: 15px;
+  background: #ff4d88;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.year {
+  font-weight: bold;
+  color: #666;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.resume-item h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Summary */
+.summary-box {
+  background: #f9f9f9;
+  border-left: 4px solid #ff4d88;
+  padding: 15px 20px;
+  margin: 10px 0 40px;
+  border-radius: 6px;
+}
+
+.summary-name {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  text-transform: uppercase;
+}
+
+.summary-box p {
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* Skills */
+.skill-name {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.skill-bar {
+  background: #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 12px;
+}
+
+.skill-progress {
+  height: 12px;
+  background: #ff4d88;
+  border-radius: 8px;
+}
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 10px;   /* jarak icon dan text */
+    color: #fff;
+    text-decoration: none;
+    margin: 12px 0;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.sidebar a i {
+    width: 20px; /* biar rata */
+    text-align: center;
+}
+.sidebar a:hover {
+    color: #ff4d88;
+}
+/* Footer */
+.footer {
+  background: #ffcce0;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #444;
+  margin-top: 40px;
+}
+
+/* Tombol Scroll to Top */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff4da6;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 18px;
+  cursor: pointer;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  transition: 0.3s;
+  z-index: 999;
+}
+
+#scrollTopBtn:hover {
+  background: #e63e8a;
+}
